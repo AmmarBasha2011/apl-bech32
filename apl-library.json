@@ -1,0 +1,20 @@
+{
+  "name": "bech32",
+  "package": "bech32",
+  "version": "1.0.0",
+  "title": "مكتبة bech32 — مكتبة bech32 للغة APL للغة APL",
+  "description": "مكتبة bech32 للغة APL. كلمات عربية للغة APL تلف حزمة bech32.",
+  "entry": "bech32_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bech32"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bech32"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bech32"
+}
